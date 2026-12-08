@@ -21934,9 +21934,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 3529.623261382288,
-			"y": 5116.344776469071,
-			"z": 0.05,
+			"x": 0,
+			"y": 0,
+			"z": 1,
 			"meta": {},
 			"id": "camera:page:JxdvFyJEOD-mJuztFtK4Y",
 			"typeName": "camera"
@@ -25468,9 +25468,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 2922.2553030210534,
-			"y": 2843.1053405127745,
-			"z": 0.08594821698106964,
+			"x": 0,
+			"y": 0,
+			"z": 1,
 			"meta": {},
 			"id": "camera:page:sITTEVLzzlJ5t-WHY_SnW",
 			"typeName": "camera"
@@ -29340,9 +29340,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 12412.38766311069,
-			"y": 5459.905930433513,
-			"z": 0.05,
+			"x": 4109.516405930571,
+			"y": 585.546015700379,
+			"z": 0.1626586962596928,
 			"meta": {},
 			"id": "camera:page:page",
 			"typeName": "camera"
@@ -51327,10 +51327,8 @@
 		{
 			"editingShapeId": null,
 			"croppingShapeId": null,
-			"selectedShapeIds": [
-				"shape:CAPqUbwWZINn6snueoIfh"
-			],
-			"hoveredShapeId": "shape:LvRi1ZuJvU-hv7D5GYSV6",
+			"selectedShapeIds": [],
+			"hoveredShapeId": null,
 			"erasingShapeIds": [],
 			"hintingShapeIds": [],
 			"focusedGroupId": null,
@@ -57160,7 +57158,7 @@
 			"editingShapeId": null,
 			"croppingShapeId": null,
 			"selectedShapeIds": [],
-			"hoveredShapeId": null,
+			"hoveredShapeId": "shape:0fY5WjG4stm6HbAcq53eB",
 			"erasingShapeIds": [],
 			"hintingShapeIds": [],
 			"focusedGroupId": null,
@@ -76583,9 +76581,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": -16069.43939500677,
-			"y": -375.66946685070627,
-			"z": 0.9232838794781922,
+			"x": 0,
+			"y": 0,
+			"z": 1,
 			"meta": {},
 			"id": "camera:page:K2uazwdhqxDCJCOt3ekMQ",
 			"typeName": "camera"
@@ -82064,6 +82062,14 @@
 			"parentId": "shape:XgoJW_xAibf7sUUbW0sag",
 			"index": "aIR8r",
 			"typeName": "shape"
+		},
+		{
+			"name": "",
+			"color": "#7B66DC",
+			"imageUrl": "",
+			"meta": {},
+			"id": "user:35V26-T5p_J0MCgkoFkHX",
+			"typeName": "user"
 		},
 		{
 			"x": 285.41269695791925,
@@ -132827,9 +132833,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": -1075.2066529443005,
-			"y": 2235.8957232103694,
-			"z": 0.11539407849358539,
+			"x": 0,
+			"y": 0,
+			"z": 1,
 			"meta": {},
 			"id": "camera:page:YYCvX1xQpn-RpD9SKOZHx",
 			"typeName": "camera"
@@ -134871,14 +134877,14 @@
 				"rotation": 0
 			},
 			"isFocusMode": false,
-			"exportBackground": false,
+			"exportBackground": true,
 			"isDebugMode": false,
 			"isToolLocked": false,
 			"screenBounds": {
 				"x": 0,
 				"y": 0,
-				"w": 1911,
-				"h": 1286
+				"w": 2786,
+				"h": 1287
 			},
 			"insets": [
 				false,
@@ -134903,7 +134909,7 @@
 			"duplicateProps": null,
 			"cameraState": "idle",
 			"id": "instance:instance",
-			"currentPageId": "page:K2uazwdhqxDCJCOt3ekMQ",
+			"currentPageId": "page:page",
 			"typeName": "instance"
 		},
 		{
@@ -144049,9 +144055,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": -4220.835391913979,
-			"y": -199.87426879662416,
-			"z": 0.05,
+			"x": 0,
+			"y": 0,
+			"z": 1,
 			"meta": {},
 			"id": "camera:page:I1hKl8iyaQfb3jczmP3kN",
 			"typeName": "camera"
@@ -147616,9 +147622,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 2393.105707279023,
-			"y": 3773.4599411895483,
-			"z": 0.07470561509039596,
+			"x": 0,
+			"y": 0,
+			"z": 1,
 			"meta": {},
 			"id": "camera:page:z5YIdwceCG_-Z-ZwrrTBB",
 			"typeName": "camera"

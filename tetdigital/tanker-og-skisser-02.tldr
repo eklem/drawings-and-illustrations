@@ -19,17 +19,17 @@
 			"com.tldraw.asset.bookmark": 2,
 			"com.tldraw.shape.group": 0,
 			"com.tldraw.shape.text": 4,
-			"com.tldraw.shape.bookmark": 2,
+			"com.tldraw.shape.bookmark": 4,
 			"com.tldraw.shape.draw": 5,
-			"com.tldraw.shape.geo": 12,
-			"com.tldraw.shape.note": 13,
+			"com.tldraw.shape.geo": 14,
+			"com.tldraw.shape.note": 15,
 			"com.tldraw.shape.line": 5,
 			"com.tldraw.shape.frame": 1,
 			"com.tldraw.shape.arrow": 8,
 			"com.tldraw.shape.highlight": 4,
 			"com.tldraw.shape.embed": 4,
-			"com.tldraw.shape.image": 5,
-			"com.tldraw.shape.video": 4,
+			"com.tldraw.shape.image": 7,
+			"com.tldraw.shape.video": 6,
 			"com.tldraw.binding.arrow": 1
 		}
 	},
@@ -21934,9 +21934,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 0,
-			"y": 0,
-			"z": 1,
+			"x": -1922.7431953306498,
+			"y": -2689.865957772823,
+			"z": 0.5831260211583765,
 			"meta": {},
 			"id": "camera:page:JxdvFyJEOD-mJuztFtK4Y",
 			"typeName": "camera"
@@ -23884,8 +23884,8 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 2447.609996425746,
-			"y": 3215.932966962604,
+			"x": 2419.337084567119,
+			"y": 3201.2840285748857,
 			"rotation": 0,
 			"isLocked": false,
 			"opacity": 1,
@@ -25468,9 +25468,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 0,
-			"y": 0,
-			"z": 1,
+			"x": 9159.13744472307,
+			"y": 5580.429590450908,
+			"z": 0.10480106485039617,
 			"meta": {},
 			"id": "camera:page:sITTEVLzzlJ5t-WHY_SnW",
 			"typeName": "camera"
@@ -29340,9 +29340,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 4109.516405930571,
-			"y": 585.546015700379,
-			"z": 0.1626586962596928,
+			"x": 4465.390937846141,
+			"y": 286.5636485805084,
+			"z": 0.17595649031154012,
 			"meta": {},
 			"id": "camera:page:page",
 			"typeName": "camera"
@@ -57158,7 +57158,7 @@
 			"editingShapeId": null,
 			"croppingShapeId": null,
 			"selectedShapeIds": [],
-			"hoveredShapeId": "shape:0fY5WjG4stm6HbAcq53eB",
+			"hoveredShapeId": null,
 			"erasingShapeIds": [],
 			"hintingShapeIds": [],
 			"focusedGroupId": null,
@@ -76581,9 +76581,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 0,
-			"y": 0,
-			"z": 1,
+			"x": 4443.158226516687,
+			"y": 4902.492902767186,
+			"z": 0.1281675792495432,
 			"meta": {},
 			"id": "camera:page:K2uazwdhqxDCJCOt3ekMQ",
 			"typeName": "camera"
@@ -93855,6 +93855,70 @@
 			"parentId": "shape:S8wVwoBf_tESn_34Fpif0",
 			"index": "a2fqU",
 			"props": {},
+			"typeName": "shape"
+		},
+		{
+			"x": 2928.225528887466,
+			"y": 2805.1030503344127,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:eF3HEuQg2rs9OIqRpY-Qu",
+			"type": "note",
+			"props": {
+				"color": "light-green",
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Holdninger tar lang tid, men det er en snarvei (gå den store gruppa til å dytte på den lille)"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Du har hatt tilsvarende situasjon tidligere med aggresive kontroller på 90-tallet"
+								}
+							]
+						}
+					]
+				},
+				"size": "m",
+				"font": "mono",
+				"align": "start",
+				"verticalAlign": "start",
+				"labelColor": "black",
+				"growY": 372,
+				"fontSizeAdjustment": 1,
+				"url": "",
+				"scale": 1,
+				"textLastEditedBy": "35V26-T5p_J0MCgkoFkHX"
+			},
+			"parentId": "page:JxdvFyJEOD-mJuztFtK4Y",
+			"index": "b1UPvQ",
 			"typeName": "shape"
 		},
 		{
@@ -132833,9 +132897,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 0,
-			"y": 0,
-			"z": 1,
+			"x": 10178.49158503177,
+			"y": 6146.352325845591,
+			"z": 0.07242076051381956,
 			"meta": {},
 			"id": "camera:page:YYCvX1xQpn-RpD9SKOZHx",
 			"typeName": "camera"
@@ -134869,7 +134933,9 @@
 		{
 			"followingUserId": null,
 			"opacityForNextShape": 1,
-			"stylesForNextShape": {},
+			"stylesForNextShape": {
+				"tldraw:color": "light-green"
+			},
 			"brush": null,
 			"scribbles": [],
 			"cursor": {
@@ -134883,8 +134949,8 @@
 			"screenBounds": {
 				"x": 0,
 				"y": 0,
-				"w": 2786,
-				"h": 1287
+				"w": 1169,
+				"h": 800
 			},
 			"insets": [
 				false,
@@ -134899,7 +134965,7 @@
 			"isChatting": false,
 			"highlightedUserIds": [],
 			"isFocused": true,
-			"devicePixelRatio": 1,
+			"devicePixelRatio": 2,
 			"isCoarsePointer": false,
 			"isHoveringCanvas": true,
 			"openMenus": [],
@@ -134909,7 +134975,7 @@
 			"duplicateProps": null,
 			"cameraState": "idle",
 			"id": "instance:instance",
-			"currentPageId": "page:page",
+			"currentPageId": "page:JxdvFyJEOD-mJuztFtK4Y",
 			"typeName": "instance"
 		},
 		{
@@ -144055,9 +144121,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 0,
-			"y": 0,
-			"z": 1,
+			"x": -5114.944654201146,
+			"y": -4672.289571558805,
+			"z": 0.07782188607292843,
 			"meta": {},
 			"id": "camera:page:I1hKl8iyaQfb3jczmP3kN",
 			"typeName": "camera"
@@ -147622,9 +147688,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 0,
-			"y": 0,
-			"z": 1,
+			"x": 4025.621785385,
+			"y": 558.1936809905824,
+			"z": 0.06990134118934274,
 			"meta": {},
 			"id": "camera:page:z5YIdwceCG_-Z-ZwrrTBB",
 			"typeName": "camera"
